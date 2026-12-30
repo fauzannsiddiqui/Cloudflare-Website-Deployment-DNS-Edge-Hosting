@@ -79,6 +79,27 @@ Cloudflare's built-in content delivery infrastructure is used to serve the websi
 - Verified that pushing website changes triggers an updated deployment.
 - Checked the deployed website after updates.
 
+## Source Website & Attribution
+
+The website template used in this project was obtained from the following open-source repository:
+
+**Original Repository:** https://github.com/AnilSeervi/DevFolio
+
+**Original Author:** Anil Seervi
+
+The original website design and template development were not my contributions. I used the existing template as the website source and focused on its hosting and deployment infrastructure.
+
+My contributions included:
+
+- Connecting the website repository to Cloudflare Pages.
+- Configuring GitHub integration for automatic deployments.
+- Deploying the static website using Cloudflare Pages.
+- Publishing the website through a free `pages.dev` subdomain.
+- Verifying automatic deployments after GitHub updates.
+- Verifying HTTPS accessibility.
+
+The original project is licensed under the MIT License. The original license and copyright notice should be retained when redistributing its source code.
+
 ## Project Scope and Limitations
 
 - Static website deployment only.
