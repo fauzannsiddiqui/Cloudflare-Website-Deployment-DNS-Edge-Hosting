@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Fauzan Siddiqui | Cloud Infrastructure Engineer</title>
+    <meta name="description" content="Portfolio of Fauzan Siddiqui, focused on Linux server administration, cloud infrastructure, and networking." />
+    <meta name="theme-color" content="#36d1dc" />
+    <link rel="icon" type="image/png" href="./assets/devfolio-logo.png" />
+
+    <!-- Link previews (LinkedIn, WhatsApp, Slack, X/Twitter) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fauzan Siddiqui | Cloud Infrastructure Engineer" />
+    <meta property="og:description" content="Portfolio of Fauzan Siddiqui, focused on Linux server administration, cloud infrastructure, and networking." />
+    <meta property="og:image" content="./assets/01-website-view.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Styles & icons (single Font Awesome load so fa-upwork works) -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css"
+    />
+
+    <!-- Scroll animations (remove if you prefer no motion) -->
+    <script defer src="./javascript/scrollreveal.min.js"></script>
+    <script defer src="./javascript/scrollveal.js"></script>
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <div id="hero">
+      <section class="container">
+        <h1 class="hero-title">
+          Hi, my name is <span class="text-color-main name">Fauzan Siddiqui</span>
+          <br />
+          I'm a cloud infrastructure engineer.
+        </h1>
+        <p class="hero-cta">
+          <a class="cta-btn cta-btn--hero" href="#contact">Get in touch</a>
+        </p>
+      </section>
+      <a href="#about" class="scroll-down-link" aria-label="scroll-down">
+        <div class="scroll-down"></div
+      ></a>
+    </div>
+    <!-- /END Hero Section -->
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="row about-wrapper">
+          <div class="about-wrapper__image">
+            <img
+              class="img-fluid"
+              src="./assets/my pic.jpeg"
+              alt="Profile Image"
+              width="450"
+              height="525"
+            />
+          </div>
+          <div class="about-wrapper__info">
+            <p class="about-wrapper__info-text">
+I am a Telecommunications Engineering student at NED University of Engineering and Technology, building my career in Cloud Infrastructure and Infrastructure Engineering.
+I focus on designing, deploying, securing, and managing cloud and server infrastructure, with hands-on experience and continuous learning in Linux, networking, cloud platforms, and containerized environments.
+My current areas of focus include:
+<br>• Cloud infrastructure and server deployment
+<br>• Linux system administration
+<br>• Cloud networking and security
+<br>• Docker and containerized applications
+<br>• Server configuration, monitoring, and troubleshooting
+<br>• Infrastructure automation
+
+            </p>
+            <p class="about-wrapper__info-text">
+My goal is to become a skilled Cloud Infrastructure Engineer and work on reliable, secure, and scalable infrastructure for businesses and applications.
+I am also interested in freelance and professional opportunities where I can work on real-world cloud and infrastructure projects while continuing to develop my expertise.
+            </p>
+            <span class="about-wrapper__cta">
+              <a href="#contact" class="cta-btn cta-btn--resume">View contact</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END About Section -->
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="project-wrapper">
+          <h2 class="section-title dark-blue-text">Projects</h2>
+
+          <!-- Project 1: completed -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <p class="project-status project-status--complete">Local dynamic website deployment</p>
+              <h3 class="project-wrapper__text-title">Linux Server Administration &amp; Application Deployment</h3>
+              <p class="project-wrapper__text-info">
+                Deployed an existing Node.js application on an Ubuntu Server virtual machine using VMware Workstation. Configured NGINX as a reverse proxy, managed the application with systemd, connected it to MySQL, and configured SSH access and UFW firewall rules. VMware bridged networking allowed the server to be reached by other devices on the local network. Tested service status, application connectivity, and server logs. This project was tested over the LAN using HTTP; it was not a public cloud deployment.
+              </p>
+              <p class="project-wrapper__text-info"><strong>Technologies:</strong> Ubuntu Server, Linux, NGINX, Node.js, MySQL, systemd, SSH, UFW, VMware Workstation.</p>
+              <div class="project-wrapper__text-btns">
+                <a href="https://github.com/fauzannsiddiqui/Linux-Server-Administration-Application-Deployment" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects">View full documentation</a>
+              </div>
+            </div>
+            <div class="project-wrapper__image">
+              <a href="https://github.com/fauzannsiddiqui/Linux-Server-Administration-Application-Deployment" target="_blank" rel="noopener noreferrer" aria-label="Open Linux server project documentation">
+                <div class="thumbnail rounded">
+                  <img src="./assets/01-website-view.png" class="img-fluid" alt="Website deployed on the Ubuntu Linux server" width="1366" height="767" />
+                </div>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: website completed; Cloudflare deployment to be documented after it is tested -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <p class="project-status project-status--complete">Cloudflare static website deployment </p>
+              <h3 class="project-wrapper__text-title">Cloudflare Website Deployment, DNS & Edge Hosting</h3>
+              <p class="project-wrapper__text-info">
+Deployed an existing static website using Cloudflare Pages, demonstrating practical experience with cloud-based website hosting, deployment management, DNS configuration, and HTTPS.
+Integrated the GitHub repository with Cloudflare Pages to enable automatic deployments whenever changes are pushed to the repository. Configured DNS records, HTTPS, redirects, and caching rules to provide reliable website accessibility and efficient content delivery.
+              </p>
+              <p class="project-wrapper__text-info"><strong>Technologies:</strong> Cloudflare Pages, Cloudflare DNS, Git & GitHub, GitHub Actions (basic deployment validation), HTTPS / SSL/TLS, HTTP Headers & Caching.</p>
+              <div class="project-wrapper__text-btns">
+                <a href="https://github.com/fauzannsiddiqui" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects">View full documentation</a>
+              </div>
+            </div>
+            <div class="project-wrapper__image">
+              <div class="thumbnail rounded">
+                <img src="./assets/cloudflare-pages-project.svg" class="img-fluid" alt="Portfolio website deployment workflow planned for Cloudflare Pages" width="1366" height="767" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: planned project; update status and details after implementation -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <p class="project-status project-status--complete">AWS three tier website deployment</p>
+              <h3 class="project-wrapper__text-title">AWS Cloud Infrastructure &amp; Network Architecture</h3>
+              <p class="project-wrapper__text-info">
+Designed and deployed a structured AWS cloud infrastructure using the AWS Management Console, focusing on cloud networking, infrastructure architecture, compute resources, and security configuration.
+Created an Amazon Virtual Private Cloud (VPC) with public and private subnets, configured route tables, Internet Gateway connectivity, and security groups to control network traffic and establish network segmentation.
+Provisioned a Linux EC2 instance to demonstrate cloud compute deployment, remote server administration, and secure connectivity. Configured IAM permissions and AWS networking components to organize infrastructure resources and apply fundamental cloud security principles.
+              </p>
+              <p class="project-wrapper__text-info"><strong>Technologies:</strong> Amazon Web Services (AWS), AWS Management Console, Amazon VPC, Amazon EC2, AWS IAM, Security Groups, Public & Private Subnets, Route Tables, Internet Gateway, Linux, SSH</p>
+              <div class="project-wrapper__text-btns">
+                <a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--hero cta-btn--projects">AWS service overview</a>
+              </div>
+            </div>
+            <div class="project-wrapper__image">
+              <div class="thumbnail rounded">
+                <img src="./assets/aws-network-project.svg" class="img-fluid" alt="Conceptual AWS VPC network architecture for a planned project" width="1366" height="767" />
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- End Projects Section -->
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-wrapper">
+          <p class="contact-wrapper__text">For professional updates and project discussions, connect with me on LinkedIn.</p>
+          <a href="https://www.linkedin.com/in/fauzannsiddiqui/" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn--resume">LinkedIn Profile</a>
+        </div>
+      </div>
+    </section>
+    <!-- END Contact Section -->
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <a href="#hero" class="back-to-top" aria-label="go back to top">
+          <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
+        </a>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/fauzannsiddiqui/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/fauzannsiddiqui" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.upwork.com/freelancers/~0155255ae2bfb9201f?mp_source=share" target="_blank" rel="noopener noreferrer" aria-label="Upwork">
+            <i class="fa-brands fa-upwork"></i>
+          </a>
+        </div>
+        <hr />
+        <p class="footer__text">
+          &copy; <span id="year"></span> Fauzan Siddiqui. Portfolio template adapted from DevFolio by Anil Seervi.
+        </p>
+      </div>
+    </footer>
+    <!-- END Footer Section -->
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear()
+    </script>
+    <script src="./javascript/vanilla-tilt.min.js"></script>
+    <script type="text/javascript" src="./javascript/valtilt.js"></script>
+  </body>
+</html>
